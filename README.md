@@ -5,6 +5,7 @@
 [![PyPI - Version](https://img.shields.io/pypi/v/fuzzy-rank-ensemble-torch)](https://pypi.org/project/fuzzy-rank-ensemble-torch/)
 [![PyPI - Downloads](https://img.shields.io/pypi/dm/fuzzy-rank-ensemble-torch)](https://pypi.org/project/fuzzy-rank-ensemble-torch/)
 [![Python Version](https://img.shields.io/pypi/pyversions/fuzzy-rank-ensemble-torch)](https://pypi.org/project/fuzzy-rank-ensemble-torch/)
+[![DOI](https://zenodo.org/badge/github/934105025.svg)](https://doi.org/10.5281/zenodo.25202870)
 
 A PyTorch-based implementation of a Fuzzy Rank-based Ensemble compatible with the MONAI framework for medical image segmentation and classification tasks.
 
